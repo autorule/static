@@ -1,5 +1,5 @@
 # NAME: ChinaCompanyIp
-# UPDATED: 2026-11-30 02:24:42
+# UPDATED: 2026-12-01 09:42:14
 # TOTAL: 208
 payload:
   - IP-CIDR,8.128.0.0/10,no-resolve
